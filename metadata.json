@@ -1,0 +1,6 @@
+{
+  "name": "Jangala — The Village Legend",
+  "description": "JANGALA — THE VILLAGE LEGEND (మనోడు మామూలోడు కాదు!): A 2.5D photographic character 3D open-world South Indian Telugu village comedy adventure game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
